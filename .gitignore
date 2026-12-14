@@ -1,0 +1,44 @@
+# Ignored files / folders
+
+# Flutter, Dart, Pub
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+.history/
+.atom/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Android / Gradle local
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Release binaries: upload these to GitHub Releases instead of committing them.
+# Use `git add -f dist/*.apk` only if you intentionally want them in the repo.
+dist/*.apk
+
+# Logs / migrations
+*.log
+migrate_working_dir/
+.svn/
+.swiftpm/
