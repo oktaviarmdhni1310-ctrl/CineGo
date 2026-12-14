@@ -1,5 +1,11 @@
 # CineGo — Sistem Pemesanan & Validasi Tiket Bioskop
 
+## Tim Pengembang
+
+- [@oktaviarmdhni1310-ctrl](https://github.com/oktaviarmdhni1310-ctrl) - Oktavia Ramadhani
+- [@ferbian2410-ctrl](https://github.com/ferbian2410) - Febrian
+- [@saabillaa](https://github.com/username-saabillaa) - Sabilla
+
 Dua aplikasi Flutter terpisah yang saling terhubung lewat Wi-Fi:
 
 | Aplikasi | Folder | Peran |
